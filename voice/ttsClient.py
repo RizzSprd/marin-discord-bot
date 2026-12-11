@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 API_KEY = os.getenv("FISH_API_KEY")
-REFERENCE_ID = os.getenv("FISH_REFERENCE_MARIN")
+REFERENCE_ID = "53cfcc94d26a4b148f8e7712d288aa57"
 
 if not API_KEY:
     raise ValueError("FISH_API_KEY belum diisi di .env")
